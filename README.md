@@ -51,6 +51,17 @@ October 29, 2026: By its own standards, this project is a failure. I am winding 
 Build note: “it builds” means it builds locally. The finite-base chunks are too large for the
 current GitHub setup, so local builds are the authoritative check here.
 
+## Triple Interface V2 (upstream workbench)
+
+The upstream replacement in [Triple Interface V2](SupportingDocs/TripleInterfaceV2BankedShortShift.md)
+uses full window energies on a pooled prime-denominator bank. Its numerator average attenuates
+nonzero short shifts without assuming that every input spreads its energy across arcs. A
+near-diagonal sector of the actual Vaughan coefficient has a proved product gap and an explicit
+relative short-shift saving; its complement is kept unchanged. See the note for the continuous
+paper proof, the finite Lean theorems, and the scope of the saving. The full coefficient and its
+cross terms have not been brought under that saving. This workbench does not replace the
+Goldbach endpoint or use the historical certificate.
+
 ## October 2026 Route A consistency correction
 
 The universal positive-mean version of Route A cannot be closed with the current fixed-width prime
